@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+lightgbm
+catboost
+shap
+matplotlib
+seaborn
+jupyter
+ipykernel
+kagglehub

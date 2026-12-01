@@ -1,0 +1,16 @@
+y_true,y_pred_prob,title,industry,has_logo,profile_len,nlp_score
+1,0.0019,"Agency Sales Managers $150-$175,000/yr",Financial Services,1,690,0.0196
+1,0.0026,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0182
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Financial Services,1,690,0.0233
+1,0.0028,"Agency Sales Managers $150-$175,000/yr",Financial Services,1,690,0.0194
+1,0.0028,"Account Sales Managers $80-$130,000/yr",Facilities Services,1,690,0.0233
+1,0.0029,"Agency Sales Managers $150-$175,000/yr",Financial Services,1,690,0.0196
+1,0.0029,"Agency Sales Managers $150-$175,000/yr",Facilities Services,1,690,0.0218
+1,0.0029,"Agency Sales Managers $150-$175,000/yr",Financial Services,1,690,0.0196

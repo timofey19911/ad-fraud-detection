@@ -1,0 +1,16 @@
+y_true,y_pred_prob,title,industry,has_logo,profile_len,nlp_score
+0,0.9598,DATA ENTRY CLERK SPECIALIST,Government Administration,0,0,0.6129
+0,0.9302,Casual/Part-Time Position,MISSING,0,0,0.5467
+0,0.8674,Accounting/Data entry,Accounting,0,0,0.4709
+0,0.838,Part-Time Administrative/Data Entry I,Consumer Services,0,0,0.2903
+0,0.76,Administrative Assistant,Marketing and Advertising,1,875,0.1866
+0,0.7465,CALL CENTER MANAGER,"Health, Wellness and Fitness",0,0,0.3799
+0,0.6634,Customer support(Junior position),Accounting,0,0,0.2371
+0,0.6437,Customer Service ,Hospital & Health Care,0,0,0.4651
+0,0.636,Operating Room RN ,Hospital & Health Care,0,0,0.402
+0,0.6114,Payroll  Clerk $20/hr,Information Technology and Services,0,0,0.4535
+0,0.5883,Field Tech Follow up,Real Estate,0,0,0.4409
+0,0.5586,Customer Service/ $18hr,Graphic Design,0,0,0.4273
+0,0.5427,Customer Sales Representative,Medical Devices,0,0,0.3634
+0,0.5257,Customer Service/ $18hr,MISSING,0,0,0.4273
+0,0.5135,Administrative Assistant,Insurance,1,0,0.4863
